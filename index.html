@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Management - Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>🛠 Service Management - Admin Panel</h2>
+        
+        <div class="form-container">
+            <h3 id="form-title">Add New Service</h3>
+            <form id="service-form">
+                <input type="hidden" id="service-id">
+
+                <div class="form-group">
+                    <label>Service Title *</label>
+                    <input type="text" id="title" required placeholder="e.g., Web Development">
+                </div>
+
+                <div class="form-group">
+                    <label>Category *</label>
+                    <input type="text" id="category" required placeholder="e.g., IT Services">
+                </div>
+
+                <div class="form-group">
+                    <label>Image URL</label>
+                    <input type="url" id="image_url" placeholder="https://example.com/image.jpg">
+                </div>
+
+                <div class="form-group">
+                    <label>Description *</label>
+                    <textarea id="description" rows="3" required placeholder="Enter service description..."></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" id="submit-btn" class="btn btn-add">Add Service</button>
+                    <button type="button" id="cancel-btn" class="btn btn-cancel" style="display: none;">Cancel Edit</button>
+                </div>
+            </form>
+        </div>
+
+        <h3>📋 Existing Services</h3>
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Image</th>
+                        <th>Title</th>
+                        <th>Category</th>
+                        <th>Description</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="services-table-body">
+                    </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
